@@ -1,1 +1,1 @@
-footer
+Prebrskajte navigacijsko vrstico in se spoznajte z našo aplikacijo.
