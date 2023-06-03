@@ -1,1 +1,1 @@
-Naše rešitve ni potrebno namestiti. Za uporabo obiščite https://profityraj.si/ in se prijavite z klikom na gumb "Log in" v zgornjem desnem kotu.
+Naše rešitve ni potrebno namestiti. Za uporabo obiščite https://profityraj.si/ in se prijavite/registrirajte z klikom na gumb "Log in" oz. "Register" v zgornjem desnem kotu.
