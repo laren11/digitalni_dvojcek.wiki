@@ -1,9 +1,10 @@
 # Spletna aplikacija
 1. Klonirate projekt in ga naložite na vašo napravo
 2. Odprete CMD in zaženete "npm install" v mapi "frontend" in "backend"
-3. Zaženete "frontend" z ukazom "npm start"
-3. Zaženete "backend" z ukatom "npm run dev"
-4. Aplikacija se bo odprla v novem oknu v vašem brskalniku
+3. V bazi mongoDB ustvarite novo bazo in prekopirate URL v ".env" datoteko v "backend" mapi
+4. Zaženete "frontend" z ukazom "npm start"
+5. Zaženete "backend" z ukatom "npm run dev"
+6. Aplikacija se bo odprla v novem oknu v vašem brskalniku
 
 # Pridobivanje in generiranje podatkov (Kotlin App)
 1. Mapo "dataScraper" odprete v urejevalniku, ki podpira Kotlin
