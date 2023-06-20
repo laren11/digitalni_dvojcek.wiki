@@ -20,7 +20,7 @@ Namen implementacije je upravljanje pridobivanja podatkov, pregledovanje podatko
 
 Vmesnik je zgrajen na osnovi Kotlin Compose Multiplatform. Ob zagonu aplikacije se nam odpre okno in na sredini gumb "Get data", s katerim zaženemo funkcijo scrapeAll() in pridobimo podatke iz kripto borz. Ko se pridobijo podatki se pogled spremeni v seznam, kjer lahko podatke urejamo, zbrišemo ali pa jih pošljemo v bazo. V navigacijski vrstici lahko izberemo možnost generiranja podatkov. V generacijskem pogledu lahko določimo omejitve števila generiranih valut in cene.
 
-# Spletni vmesnik
+# Spletni vmesnik in spletna storitev
 ## Avtentikacija s pomočjo žetonov JWT
 Namen te implementacije je spodbudit uporabnika k prijavi, saj z tem dobi dodatne možnosti upravljanja aplikacije.
 
@@ -37,3 +37,8 @@ Ob kliku na vrstico tabele nas aplikacija navigira v nov pogled, kjer vidimo gra
 Namen te implementacije je prikazati lokacije kripto bankomatov po Sloveniji
 
 Podatki za lokacije bankomatov so pridobljeni iz spleta in shranjeni v bazo. Ob obisku strani "Map" v naši aplikaciji, se ti podatki pridobijo. Ker podatki vsebujejo geolokacijo bankomatov jih lahko z pomočjo knjižnice leaflet prikažemo na zemljevidu.
+
+## Prenašanje podatkov preko spletnih vtičev
+Namen prenašanja podatkov preko spletnih vtičev je hitrejše pošiljanje podatkov iz zalednega dela na čelni del, saj se uporablja TCP protokol.
+
+Uporabljena je knjižica socket.io na zalednem delu in socket.io-client na čelnem delu. Vtiči delujejo v "ozadju", zato uporabnik nima vpliva nad njimi.
