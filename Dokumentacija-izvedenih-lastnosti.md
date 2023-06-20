@@ -15,7 +15,7 @@ Za doseg cilja je uporabljena knjižnica OkHttp, ki izvede klic API na spletno s
 
 Uporabimo ga lahko v vmesniku, ki je opisan v naslednjem delu dokumentacije.
 
-# Vmesnih za podatke
+# Vmesnik za podatke
 Namen implementacije je upravljanje pridobivanja podatkov, pregledovanje podatkov, generiranje podatkov, urejanje podatkov in pošiljanje podatkov.
 
 Vmesnik je zgrajen na osnovi Kotlin Compose Multiplatform. Ob zagonu aplikacije se nam odpre okno in na sredini gumb "Get data", s katerim zaženemo funkcijo scrapeAll() in pridobimo podatke iz kripto borz. Ko se pridobijo podatki se pogled spremeni v seznam, kjer lahko podatke urejamo, zbrišemo ali pa jih pošljemo v bazo. V navigacijski vrstici lahko izberemo možnost generiranja podatkov. V generacijskem pogledu lahko določimo omejitve števila generiranih valut in cene.
